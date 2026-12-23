@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34601.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicsMathQuiz", "MechanicsMathQuiz\MechanicsMathQuiz.csproj", "{A23A0298-43F5-4811-B52F-CE8B58370E4C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{AD0E0771-3FFA-46CA-A5FF-331C6EA35F20}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A23A0298-43F5-4811-B52F-CE8B58370E4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A23A0298-43F5-4811-B52F-CE8B58370E4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A23A0298-43F5-4811-B52F-CE8B58370E4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A23A0298-43F5-4811-B52F-CE8B58370E4C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4909FBA1-69DC-43C0-B3F4-7513505180D0}
+	EndGlobalSection
+EndGlobal
